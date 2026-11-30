@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidad — PlayAlert Chile</title>
+  <style>
+    :root {
+      --bg: #0f111a;
+      --panel: #181b28;
+      --border: #2e344e;
+      --accent: #3b82f6;
+      --accent-green: #10b981;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 28px 24px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.45);
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+      margin-bottom: 22px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(16, 185, 129, 0.15);
+      color: var(--accent-green);
+      border: 1px solid var(--accent-green);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+    h1 {
+      margin: 4px 0 6px;
+      font-size: 26px;
+      color: #ffffff;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 13px;
+    }
+    h2 {
+      color: #93c5fd;
+      font-size: 18px;
+      margin-top: 24px;
+      border-left: 3px solid var(--accent);
+      padding-left: 10px;
+    }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    .box {
+      background: #121520;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 14px 16px;
+      margin-top: 14px;
+      font-size: 14px;
+    }
+    a { color: #60a5fa; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 30px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">POLÍTICA OFICIAL • GOOGLE PLAY</span>
+      <h1>Política de Privacidad — PlayAlert Chile</h1>
+      <div class="meta">
+        Desarrollador: <strong>WindowsFan Dev</strong> &bull;
+        Paquete: <code>windowsfan.androiddev.playalertsecurity</code> &bull;
+        Última actualización: <strong>Noviembre de 2026</strong>
+      </div>
+    </header>
+
+    <p>
+      En <strong>PlayAlert Chile</strong> respetamos tu privacidad. Esta Política de Privacidad explica de forma clara
+      qué datos utiliza la aplicación, con qué propósito funcional se procesan y cómo se protegen.
+    </p>
+
+    <h2>1. Datos de Ubicación (GPS)</h2>
+    <p>
+      PlayAlert Chile solicita permiso de ubicación precisa y aproximada (<code>ACCESS_FINE_LOCATION</code> y
+      <code>ACCESS_COARSE_LOCATION</code>) únicamente mientras la aplicación está en uso para:
+    </p>
+    <ul>
+      <li>Centrar el mapa interactivo en tu sector actual en Chile.</li>
+      <li>Calcular rutas y distancias hacia destinos o estaciones de Metro y EFE.</li>
+      <li>Publicar alertas comunitarias en tiempo real (como congestión vehicular, accidentes, árboles caídos o cortes de suministro) asociadas a las coordenadas elegidas por el usuario.</li>
+    </ul>
+    <div class="box">
+      <strong>Importante:</strong> PlayAlert Chile <strong>no rastrea tu ubicación en segundo plano</strong> cuando cierras la aplicación, ni vincula las alertas publicadas a tu nombre, RUT, correo electrónico o número de teléfono.
+    </div>
+
+    <h2>2. Alertas Comunitarias en Tiempo Real (Firebase)</h2>
+    <p>
+      Cuando publicas un reporte en el mapa, la aplicación envía únicamente la categoría de la alerta, la descripción escrita por ti, las coordenadas geográficas del incidente y la marca de tiempo (<em>timestamp</em>) a nuestra base de datos en <strong>Google Firebase Realtime Database</strong> para que otros usuarios cercanos puedan visualizarla.
+    </p>
+
+    <h2>3. Servicios de Mapas y Geocodificación de Terceros</h2>
+    <p>
+      Para mostrar mapas, buscar direcciones y trazar rutas sin depender de rastreadores publicitarios, PlayAlert Chile realiza consultas técnicas a:
+    </p>
+    <ul>
+      <li><strong>OpenStreetMap (osmdroid):</strong> descarga de mosaicos cartográficos.</li>
+      <li><strong>Photon (Komoot) y OSRM:</strong> búsqueda de direcciones y cálculo de rutas por calles en Chile.</li>
+    </ul>
+
+    <h2>4. Almacenamiento Local en el Dispositivo</h2>
+    <p>
+      Tus preferencias de interfaz (como el tema visual o <em>skin</em> desbloqueada, usos y kilómetros acumulados) se guardan exclusivamente de forma local en tu dispositivo mediante <code>SharedPreferences</code> y nunca se venden ni se transfieren a terceros.
+    </p>
+
+    <h2>5. Llamadas a Servicios de Emergencia</h2>
+    <p>
+      La aplicación incluye accesos directos opcionales para marcar números oficiales de emergencia en Chile (como <strong>131 SAMU</strong>, <strong>132 Bomberos</strong>, <strong>133 Carabineros</strong> o <strong>SEC</strong>). Estas acciones abren el marcador telefónico nativo de tu dispositivo y requieren confirmación explícita del usuario antes de iniciar cualquier llamada.
+    </p>
+
+    <h2>6. Publicidad y Venta de Datos</h2>
+    <p>
+      PlayAlert Chile <strong>no contiene anuncios</strong>, no utiliza SDKs de seguimiento publicitario y <strong>no vende ni comercializa datos de los usuarios</strong> bajo ninguna circunstancia.
+    </p>
+
+    <h2>7. Contacto del Desarrollador</h2>
+    <p>
+      Si tienes dudas, sugerencias o solicitudes relacionadas con esta Política de Privacidad o el funcionamiento de PlayAlert Chile, puedes contactar directamente al desarrollador a través de:
+    </p>
+    <ul>
+      <li><strong>Correo de soporte:</strong> <a href="mailto:motojuegosamir@://gmail.com">motojuegosamir@gmail.com</a></li>
+    </ul>
+
+    <footer>
+      &copy; 2026 WindowsFan Dev &bull; PlayAlert Chile. Todos los derechos reservados.
+    </footer>
+  </div>
+</body>
+</html>
