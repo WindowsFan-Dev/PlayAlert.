@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/rootContainer" android:layout_width="match_parent" android:layout_height="match_parent">
+    <org.osmdroid.views.MapView android:id="@+id/mapView" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/hudOverlay" android:layout_width="match_parent" android:layout_height="match_parent" android:padding="14dp">
+        <LinearLayout android:id="@+id/topBar" android:layout_width="0dp" android:layout_height="wrap_content" android:background="@drawable/bg_panel_glass" android:orientation="vertical" android:padding="12dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintWidth_max="560dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:id="@+id/txtTituloApp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PlayAlert Chile" android:textColor="#FFFFFF" android:textSize="17sp" android:textStyle="bold" />
+                    <TextView android:id="@+id/txtContadorAlertas" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0 alertas • Toca para GPS" android:textColor="#38BDF8" android:textSize="11sp" />
+                </LinearLayout>
+                <Button android:id="@+id/btnLogrosSkins" android:layout_width="wrap_content" android:layout_height="36dp" android:layout_marginEnd="6dp" android:backgroundTint="#6366F1" android:text="Skins" android:textColor="#FFFFFF" android:textSize="11sp" android:textStyle="bold" />
+                <Button android:id="@+id/btnToggleTrafico" android:layout_width="wrap_content" android:layout_height="36dp" android:backgroundTint="#EF4444" android:text="Trafico: ON" android:textColor="#FFFFFF" android:textSize="11sp" android:textStyle="bold" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:gravity="center_vertical" android:orientation="horizontal">
+                <EditText android:id="@+id/etDestino" android:layout_width="0dp" android:layout_height="38dp" android:layout_weight="1" android:background="#1E293B" android:hint="A donde vas? (Ej: Pitrufquen, Costanera)" android:imeOptions="actionSearch" android:inputType="text" android:paddingStart="12dp" android:paddingEnd="12dp" android:singleLine="true" android:textColor="#FFFFFF" android:textColorHint="#94A3B8" android:textSize="12sp" />
+                <Button android:id="@+id/btnBuscarRuta" android:layout_width="wrap_content" android:layout_height="38dp" android:layout_marginStart="6dp" android:backgroundTint="#0284C7" android:text="Ir" android:textColor="#FFFFFF" android:textSize="12sp" android:textStyle="bold" />
+            </LinearLayout>
+            <LinearLayout android:id="@+id/panelRutaActiva" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:gravity="center_vertical" android:orientation="horizontal" android:visibility="gone">
+                <TextView android:id="@+id/txtInfoRuta" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="#34D399" android:textSize="12sp" android:textStyle="bold" />
+                <Button android:id="@+id/btnEmpezarRuta" android:layout_width="wrap_content" android:layout_height="36dp" android:layout_marginStart="6dp" android:backgroundTint="#10B981" android:text="Empezar" android:textColor="#FFFFFF" android:textSize="11sp" android:textStyle="bold" />
+            </LinearLayout>
+            <TextView android:id="@+id/txtBannerLogro" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:background="#2E1065" android:padding="8dp" android:textColor="#FDE047" android:textSize="12sp" android:textStyle="bold" android:visibility="gone" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/bottomPanel" android:layout_width="0dp" android:layout_height="wrap_content" android:background="@drawable/bg_panel_glass" android:orientation="vertical" android:padding="12dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintWidth_max="560dp">
+            <TextView android:id="@+id/txtEstadoVivo" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp" android:ellipsize="end" android:maxLines="2" android:text="Quinta Normal, Santiago • Red en vivo:" android:textColor="#93C5FD" android:textSize="12sp" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:weightSum="3">
+                <Button android:id="@+id/btnReportarMetro" android:layout_width="0dp" android:layout_height="50dp" android:layout_marginEnd="6dp" android:layout_weight="1" android:backgroundTint="#DC2626" android:text="Metro" android:textColor="#FFFFFF" android:textSize="11sp" android:textStyle="bold" />
+                <Button android:id="@+id/btnReportarEFE" android:layout_width="0dp" android:layout_height="50dp" android:layout_marginEnd="6dp" android:layout_weight="1" android:backgroundTint="#2563EB" android:text="EFE" android:maxLines="1" android:textColor="#FFFFFF" android:textSize="11sp" android:textStyle="bold" />
+                <Button android:id="@+id/btnReportarUnificado" android:layout_width="0dp" android:layout_height="50dp" android:layout_weight="1" android:backgroundTint="#EA580C" android:text="Reportar" android:maxLines="1" android:textColor="#FFFFFF" android:textSize="11sp" android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout android:id="@+id/splashOverlay" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#090D16" android:clickable="true" android:focusable="true" android:gravity="center" android:orientation="vertical" android:padding="24dp">
+        <ImageView android:id="@+id/imgSplashLogo" android:layout_width="135dp" android:layout_height="135dp" android:src="@mipmap/ic_launcher" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:text="PLAYALERT CHILE" android:textColor="#38BDF8" android:textSize="26sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Alertas Vecinales, Metro L1-L7, EFE y Rutas" android:textColor="#94A3B8" android:textSize="11sp" />
+    </LinearLayout>
+</FrameLayout>

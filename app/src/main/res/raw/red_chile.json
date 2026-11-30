@@ -1,0 +1,361 @@
+{
+  "metro": [
+    {
+      "n": "L1 - San Pablo",
+      "lat": -33.4452,
+      "lon": -70.7231
+    },
+    {
+      "n": "L1 - Pajaritos",
+      "lat": -33.4573,
+      "lon": -70.7161
+    },
+    {
+      "n": "L1 - Las Rejas",
+      "lat": -33.4571,
+      "lon": -70.7061
+    },
+    {
+      "n": "L1 - Estacion Central",
+      "lat": -33.4519,
+      "lon": -70.6789
+    },
+    {
+      "n": "L1 - Los Heroes",
+      "lat": -33.4463,
+      "lon": -70.6606
+    },
+    {
+      "n": "L1 - Universidad de Chile",
+      "lat": -33.4428,
+      "lon": -70.6506
+    },
+    {
+      "n": "L1 - Baquedano",
+      "lat": -33.4372,
+      "lon": -70.6344
+    },
+    {
+      "n": "L1 - Pedro de Valdivia",
+      "lat": -33.4253,
+      "lon": -70.6139
+    },
+    {
+      "n": "L1 - Los Leones",
+      "lat": -33.4219,
+      "lon": -70.6094
+    },
+    {
+      "n": "L1 - Tobalaba",
+      "lat": -33.4181,
+      "lon": -70.6014
+    },
+    {
+      "n": "L1 - Escuela Militar",
+      "lat": -33.4139,
+      "lon": -70.5825
+    },
+    {
+      "n": "L1 - Los Dominicos",
+      "lat": -33.4081,
+      "lon": -70.5453
+    },
+    {
+      "n": "L2 - Hospital El Pino",
+      "lat": -33.5881,
+      "lon": -70.6789
+    },
+    {
+      "n": "L2 - La Cisterna",
+      "lat": -33.5378,
+      "lon": -70.6644
+    },
+    {
+      "n": "L2 - Lo Ovalle",
+      "lat": -33.5169,
+      "lon": -70.6581
+    },
+    {
+      "n": "L2 - Franklin",
+      "lat": -33.4714,
+      "lon": -70.6472
+    },
+    {
+      "n": "L2 - Parque O'Higgins",
+      "lat": -33.4556,
+      "lon": -70.6578
+    },
+    {
+      "n": "L2 - Santa Ana",
+      "lat": -33.4383,
+      "lon": -70.6603
+    },
+    {
+      "n": "L2 - Puente Cal y Canto",
+      "lat": -33.4328,
+      "lon": -70.6517
+    },
+    {
+      "n": "L2 - Vespucio Norte",
+      "lat": -33.3792,
+      "lon": -70.6458
+    },
+    {
+      "n": "L3 - Plaza Quilicura",
+      "lat": -33.3664,
+      "lon": -70.7289
+    },
+    {
+      "n": "L3 - Los Libertadores",
+      "lat": -33.3658,
+      "lon": -70.6844
+    },
+    {
+      "n": "L3 - Plaza de Armas",
+      "lat": -33.4378,
+      "lon": -70.6503
+    },
+    {
+      "n": "L3 - Irarrazaval",
+      "lat": -33.4542,
+      "lon": -70.6258
+    },
+    {
+      "n": "L3 - Nunoa",
+      "lat": -33.4553,
+      "lon": -70.6033
+    },
+    {
+      "n": "L3 - Plaza Egana",
+      "lat": -33.4531,
+      "lon": -70.5711
+    },
+    {
+      "n": "L3 - Fernando Castillo Velasco",
+      "lat": -33.4525,
+      "lon": -70.5561
+    },
+    {
+      "n": "L4 - Vicente Valdes",
+      "lat": -33.5264,
+      "lon": -70.5964
+    },
+    {
+      "n": "L4 - Plaza de Puente Alto",
+      "lat": -33.6117,
+      "lon": -70.5758
+    },
+    {
+      "n": "L4A - Santa Rosa",
+      "lat": -33.5336,
+      "lon": -70.6389
+    },
+    {
+      "n": "L5 - Plaza de Maipu",
+      "lat": -33.5103,
+      "lon": -70.7572
+    },
+    {
+      "n": "L5 - Pudahuel",
+      "lat": -33.4481,
+      "lon": -70.7253
+    },
+    {
+      "n": "L5 - Gruta de Lourdes",
+      "lat": -33.4411,
+      "lon": -70.6917
+    },
+    {
+      "n": "L5 - Quinta Normal",
+      "lat": -33.4408,
+      "lon": -70.6806
+    },
+    {
+      "n": "L5 - Cumming",
+      "lat": -33.4394,
+      "lon": -70.6689
+    },
+    {
+      "n": "L5 - Bellas Artes",
+      "lat": -33.4369,
+      "lon": -70.6439
+    },
+    {
+      "n": "L5 - Nuble",
+      "lat": -33.4669,
+      "lon": -70.6231
+    },
+    {
+      "n": "L5 - Bellavista de La Florida",
+      "lat": -33.5211,
+      "lon": -70.6003
+    },
+    {
+      "n": "L6 - Cerrillos",
+      "lat": -33.4844,
+      "lon": -70.6961
+    },
+    {
+      "n": "L6 - Lo Valledor",
+      "lat": -33.4783,
+      "lon": -70.6789
+    },
+    {
+      "n": "L6 - Bio Bio",
+      "lat": -33.4744,
+      "lon": -70.6419
+    },
+    {
+      "n": "L6 - Estadio Nacional",
+      "lat": -33.4631,
+      "lon": -70.6094
+    },
+    {
+      "n": "L7 - Brasil (Renca)",
+      "lat": -33.4053,
+      "lon": -70.7436
+    },
+    {
+      "n": "L7 - Huelen",
+      "lat": -33.4219,
+      "lon": -70.7069
+    },
+    {
+      "n": "L7 - Radal",
+      "lat": -33.4317,
+      "lon": -70.6961
+    },
+    {
+      "n": "L7 - Walker Martinez",
+      "lat": -33.4308,
+      "lon": -70.6836
+    },
+    {
+      "n": "L7 - Matucana",
+      "lat": -33.4303,
+      "lon": -70.6789
+    },
+    {
+      "n": "L7 - Puente Cal y Canto (L7)",
+      "lat": -33.4328,
+      "lon": -70.6517
+    },
+    {
+      "n": "L7 - Baquedano (L7)",
+      "lat": -33.4372,
+      "lon": -70.6344
+    },
+    {
+      "n": "L7 - Isidora Goyenechea",
+      "lat": -33.4158,
+      "lon": -70.6003
+    },
+    {
+      "n": "L7 - Parque Araucano",
+      "lat": -33.4014,
+      "lon": -70.5736
+    },
+    {
+      "n": "L7 - Estoril",
+      "lat": -33.3836,
+      "lon": -70.5331
+    }
+  ],
+  "efe": [
+    {
+      "n": "EFE Nos - Estacion Central",
+      "lat": -33.4522,
+      "lon": -70.6795
+    },
+    {
+      "n": "EFE Nos - Lo Valledor",
+      "lat": -33.4786,
+      "lon": -70.6792
+    },
+    {
+      "n": "EFE Nos - Pedro Aguirre Cerda",
+      "lat": -33.5011,
+      "lon": -70.6867
+    },
+    {
+      "n": "EFE Nos - Lo Espejo",
+      "lat": -33.5225,
+      "lon": -70.6922
+    },
+    {
+      "n": "EFE Nos - San Bernardo",
+      "lat": -33.5936,
+      "lon": -70.7044
+    },
+    {
+      "n": "EFE Nos - Nos",
+      "lat": -33.6458,
+      "lon": -70.7067
+    },
+    {
+      "n": "EFE Rancagua - Buin",
+      "lat": -33.7325,
+      "lon": -70.7428
+    },
+    {
+      "n": "EFE Rancagua - Paine",
+      "lat": -33.8094,
+      "lon": -70.7444
+    },
+    {
+      "n": "EFE Rancagua - Estacion Rancagua",
+      "lat": -34.1706,
+      "lon": -70.7486
+    },
+    {
+      "n": "EFE Chillan - Curico",
+      "lat": -34.9853,
+      "lon": -71.2428
+    },
+    {
+      "n": "EFE Chillan - Talca",
+      "lat": -35.4294,
+      "lon": -71.6489
+    },
+    {
+      "n": "EFE Chillan - Estacion Chillan",
+      "lat": -36.6056,
+      "lon": -72.1153
+    },
+    {
+      "n": "EFE Valparaiso - Puerto",
+      "lat": -33.0367,
+      "lon": -71.6283
+    },
+    {
+      "n": "EFE Valparaiso - Vina del Mar",
+      "lat": -33.0264,
+      "lon": -71.5519
+    },
+    {
+      "n": "EFE Valparaiso - Quilpue",
+      "lat": -33.0458,
+      "lon": -71.4442
+    },
+    {
+      "n": "EFE Valparaiso - Villa Alemana",
+      "lat": -33.0422,
+      "lon": -71.3728
+    },
+    {
+      "n": "EFE Valparaiso - Limache",
+      "lat": -32.9844,
+      "lon": -71.2772
+    },
+    {
+      "n": "EFE Biotren - Concepcion",
+      "lat": -36.8289,
+      "lon": -73.0614
+    },
+    {
+      "n": "EFE Biotren - Coronel",
+      "lat": -37.0269,
+      "lon": -73.1422
+    }
+  ]
+}
