@@ -1,0 +1,1 @@
+﻿PlayAlert Chile is a community-driven navigation and live alert map designed for Chile, built on OpenStreetMap (osmdroid) with zero trackers or proprietary Google Play Services.

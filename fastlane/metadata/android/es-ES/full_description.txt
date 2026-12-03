@@ -1,0 +1,1 @@
+﻿PlayAlert Chile es un mapa colaborativo y sistema de navegacion ciudadana en tiempo real disenado para Chile, construido sobre OpenStreetMap (osmdroid), sin publicidad ni rastreadores.
